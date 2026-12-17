@@ -12,6 +12,11 @@
   <img src="https://img.shields.io/badge/SQL-SQLite%20%7C%20PostgreSQL-003B57?logo=sqlite&logoColor=white" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/saida-subelza-59ab6237b"><img src="https://img.shields.io/badge/LinkedIn-Saida%20Subelza-0A66C2?logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:ssubelza23@gmail.com"><img src="https://img.shields.io/badge/Email-ssubelza23@gmail.com-EA4335?logo=gmail&logoColor=white" /></a>
+</p>
+
 ---
 
 ### 👩‍💻 Sobre mí
@@ -53,4 +58,4 @@ reposición según la demanda real e integra todo con Odoo.
 ### 📫 Contacto
 
 - 📧 ssubelza23@gmail.com
-- 💼 LinkedIn: _(agregar)_
+- 💼 [LinkedIn](https://www.linkedin.com/in/saida-subelza-59ab6237b)
